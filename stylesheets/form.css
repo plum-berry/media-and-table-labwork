@@ -1,0 +1,68 @@
+body{
+    background-image: url("../images/wallhaven-yj96lx_1920x1080.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+
+    min-height: 100vh;
+}
+
+.forms{
+    height: 250px;
+    width: 50%;
+    padding: 50px 50px;
+    background-color: rgba(248, 143, 58, 0.66);
+    border-radius: 30px;
+    box-shadow: 10px 10px rgba(0, 0, 0, 0.264);
+    margin-top: 200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.forms form{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+.Entry{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.Entry input{
+    height: 20px;
+    border-radius: 5px;
+    border: 1px solid black;
+    font-size: 1.1rem;
+}
+
+.Entry input:focus{
+    outline: none;
+    border: 2px solid;
+    border-color: #2564eb46;
+}
+label{
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.submit-button{
+    width: 60px ;
+    height: 30px;
+    border-radius: 8px;
+    border: 0;
+    box-shadow: 3px 3px rgba(0, 0, 0, 0.264);
+    cursor: pointer;
+    font-size: 1.1rem;
+    background-color: rgba(42, 42, 255, 0.702);
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.submit-button:hover{
+    transform: translateY(-2px)
+}
